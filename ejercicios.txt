@@ -1,0 +1,4 @@
+Ejercicios de prueba
+1. Calcular el 10% de $1300
+
+2. Calcular el IVA de una compra de 75584 (IVA a 16%)
